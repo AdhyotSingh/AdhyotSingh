@@ -8,7 +8,7 @@ Madison, WI · [adhyotsingh.com](https://adhyotsingh.com)
 
 ### [relaybench](https://github.com/AdhyotSingh/relaybench)
 
-A reproducible benchmark suite in C11 and Python for comparing pipes, Unix sockets, and shared memory on Linux. Across 7.11 million timed round trips from 495 validated runs, CPU placement increased small-message latency by up to 10.8×.
+A reproducible benchmark suite in C11 and Python for comparing pipes, Unix sockets, and shared memory on Linux. The suite recorded 7.11 million timed round trips across 495 validated runs. CPU placement increased small-message latency by up to 10.8×.
 
 ### [stratumfs](https://github.com/AdhyotSingh/stratumfs)
 
